@@ -10,3 +10,4 @@ This project is used to practice Git and GitHub collaboration workflows.
 
 ## Continuous Integration
 GitHub Actions automatically checks pushes and pull requests.
+The CI workflow runs on every push and pull request.
