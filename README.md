@@ -3,6 +3,7 @@
 This project is used to practice Git and GitHub collaboration workflows.
 
 ## How to contribute
-- Open an issue
-- Create a branch
-- Submit a pull request
+1. Open an issue describing the proposed change.
+2. Create a branch for the issue.
+3. Make and commit your changes.
+4. Submit a pull request linked to the issue.
