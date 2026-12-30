@@ -1,2 +1,8 @@
 Collaboration Demo Project
 Version 1.0
+
+Features:
+- Issue management
+- Branch-based development
+- Pull request collaboration
+- Code review before merging to ensure change quality
