@@ -7,3 +7,6 @@ This project is used to practice Git and GitHub collaboration workflows.
 2. Create a branch for the issue.
 3. Make and commit your changes.
 4. Submit a pull request linked to the issue.
+
+## Continuous Integration
+GitHub Actions automatically checks pushes and pull requests.
